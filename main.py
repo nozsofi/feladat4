@@ -1,4 +1,4 @@
-gyumolcsok = ["alma", "körte", "banán", "szőlő"]
+gyumolcsok = ["alma", "citrom", "banán", "szőlő"]
 
 print("Gyümölcsök listája:")
 
